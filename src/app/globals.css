@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --popover: #ffffff;
+  --popover-foreground: #000000;
+  --primary: #0b65cd;
+  --primary-foreground: #ffffff;
+  --secondary: #002189;
+  --secondary-foreground: #ffffff;
+  --brand-violet: #0b65cd;
+  --brand-teal: #002189;
+  --brand-rose: #F43F5E;
+  --brand-blue: #002189;
+  --brand-amber: #F59E0B;
+  --brand-gradient: linear-gradient(135deg, #0b65cd 0%, #002189 100%);
+  --muted: #f4f4f5;
+  --muted-foreground: #000000;
+  --accent: #f4f4f5;
+  --accent-foreground: #000000;
+  --destructive: #ef4444;
+  --destructive-foreground: #fafafa;
+  --border: #e4e4e7;
+  --input: #e4e4e7;
+  --ring: #075466;
+  --radius: 0.5rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-brand-violet: var(--brand-violet);
+  --color-brand-teal: var(--brand-teal);
+  --color-brand-rose: var(--brand-rose);
+  --color-brand-blue: var(--brand-blue);
+  --color-brand-amber: var(--brand-amber);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --shadow-clay: 12px 12px 24px 0 rgba(0, 0, 0, 0.05);
+  --shadow-clay-premium: 32px 32px 64px -16px rgba(0, 0, 0, 0.08);
+  --shadow-clay-inset: inset 6px 6px 12px 0 rgba(255, 255, 255, 1), inset -6px -6px 12px 0 rgba(0, 0, 0, 0.04);
+  --shadow-clay-inset-soft: inset 4px 4px 8px 0 rgba(255, 255, 255, 0.8), inset -4px -4px 8px 0 rgba(0, 0, 0, 0.02);
+  --shadow-clay-primary-inset: inset 6px 6px 12px 0 rgba(255, 255, 255, 0.3), inset -6px -6px 12px 0 rgba(7, 84, 102, 0.2);
+  --shadow-clay-violet-inset: inset 6px 6px 12px 0 rgba(255, 255, 255, 0.3), inset -6px -6px 12px 0 rgba(7, 84, 102, 0.2);
+  --shadow-clay-teal-inset: inset 6px 6px 12px 0 rgba(255, 255, 255, 0.3), inset -6px -6px 12px 0 rgba(0, 33, 137, 0.2);
+  --shadow-clay-rose-inset: inset 6px 6px 12px 0 rgba(255, 255, 255, 0.3), inset -6px -6px 12px 0 rgba(244, 63, 94, 0.15);
+  --shadow-clay-blue-inset: inset 6px 6px 12px 0 rgba(255, 255, 255, 0.3), inset -6px -6px 12px 0 rgba(0, 33, 137, 0.2);
+  --shadow-clay-amber-inset: inset 6px 6px 12px 0 rgba(255, 255, 255, 0.3), inset -6px -6px 12px 0 rgba(245, 158, 11, 0.15);
+  --shadow-clay-hover: 24px 24px 48px 0 rgba(0, 0, 0, 0.07);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-3xl: 2rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
